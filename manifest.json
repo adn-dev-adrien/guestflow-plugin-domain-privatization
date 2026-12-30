@@ -1,7 +1,7 @@
 {
   "id": "domain-privatization",
   "name": "Privatisation du domaine",
-  "version": "1.8.0",
+  "version": "1.8.1",
   "description": "Un devis et une réservation pour tout le domaine : chaque logement et chaque ressource sont fermés aux autres pendant l’événement.",
   "icon": "domain",
   "group": "stay",
@@ -13,7 +13,7 @@
   ],
   "requires": [],
   "guestflow": ">=3.18.0",
-  "sdk": "^2.97.0",
+  "sdk": "^2.102.0",
   "changelog": {
     "1.6.13": [
       "Aucun changement visible : les écritures passent par le cœur.",
@@ -182,6 +182,10 @@
       "La réservation d'une annonce groupée est composée automatiquement sur les logements de l'annonce, rangée sous le logement principal.",
       "Séjour composé : « Hébergement HT » de chaque logement suit son propre prix dans la taxe de séjour.",
       "Demande le SDK 2.97.0 de GuestFlow."
+    ],
+    "1.8.1": [
+      "L'interface du plugin est reconstruite avec des outils à jour ; rien ne change à l'écran.",
+      "Demande le SDK 2.102.0 de GuestFlow."
     ]
   }
 }
