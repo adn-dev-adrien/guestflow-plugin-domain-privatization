@@ -1,7 +1,7 @@
 {
   "id": "domain-privatization",
   "name": "Privatisation du domaine",
-  "version": "1.8.1",
+  "version": "1.8.2",
   "description": "Un devis et une réservation pour tout le domaine : chaque logement et chaque ressource sont fermés aux autres pendant l’événement.",
   "icon": "domain",
   "group": "stay",
@@ -185,6 +185,10 @@
     ],
     "1.8.1": [
       "L'interface du plugin est reconstruite avec des outils à jour ; rien ne change à l'écran.",
+      "Demande le SDK 2.102.0 de GuestFlow."
+    ],
+    "1.8.2": [
+      "Contrôles automatiques ajustés à la version 1.43.0 de l'application clients ; rien ne change à l'usage.",
       "Demande le SDK 2.102.0 de GuestFlow."
     ]
   }
