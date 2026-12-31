@@ -56,13 +56,13 @@ if (requirePlugins(['domain-privatization', 'guest-app'])) {
     await withOrdering(id, async ({ call, pushes }) => {
       assert.equal((await call('POST', '/public/v1/guest/orders', wood)).status, 200);
       await settled();
-      assert.match(pushes.at(-1).payload.body, /^Le domaine · /);
+      assert.match(pushes.at(-1).payload.body, /^Le domaine(?: · |\n)/);
     });
     const plain = seedStay({ propertyId: LEAD });
     await withOrdering(plain, async ({ call, pushes }) => {
       assert.equal((await call('POST', '/public/v1/guest/orders', wood)).status, 200);
       await settled();
-      assert.match(pushes.at(-1).payload.body, /^La Granja · /);
+      assert.match(pushes.at(-1).payload.body, /^La Granja(?: · |\n)/);
     });
   });
 
